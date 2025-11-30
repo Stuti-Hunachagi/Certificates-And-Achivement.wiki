@@ -36,6 +36,10 @@
       <b>NPTEL Software Testing</b><br>
       <img src="https://github.com/Stuti-Hunachagi/Certificates-And-Achivement/blob/main/Software%20Testing%20(2)_page-0001.jpg?raw=true" width="300">
     </td>
+    <td align="center">
+      <b>Applied Generative AI</b><br>
+      <img src="https://github.com/Stuti-Hunachagi/Certificates-And-Achivement/blob/main/Applied_Generative_AI.jpeg?raw=true" width="300">
+    </td>
    
   </tr>
  
